@@ -1,55 +1,39 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report:
+Version change: N/A → 1.0.0
+Added sections: All principles and sections based on user input
+Removed sections: None (new constitution)
+Templates requiring updates: N/A (new project)
+Follow-up TODOs: None
+-->
+# AI/Spec-Driven Book Creation using Spec-Kit Plus Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Technical Accuracy and Verifiability
+Technical accuracy grounded in reliable sources and real-world practices; All factual or technical claims must be verifiable or derived from recognized industry practices; Prefer authoritative sources: official documentation, standards, reputable blogs, and research papers
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Clear and Structured Communication
+Clear, structured explanations for a developer and software engineering audience; Writing style: professional, clear, and instructional; Explanation depth: conceptual overview → workflow → practical example; Avoid unnecessary jargon; explain new terms when introduced
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Spec-Driven Clarity
+Spec-driven clarity: all chapters and features derive from explicit specifications; Each chapter must map back to a specification or requirement; No hallucinated APIs, tools, or features
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Practical Applicability
+Practical applicability with examples, diagrams, and code snippets; Code examples must be correct, runnable, and aligned with current tooling; Diagrams: ASCII or Mermaid (where applicable); Code blocks must specify language tags
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Consistency Across Content
+Consistency across chapters in tone, terminology, and structure; Terminology must remain consistent throughout the book; Each chapter includes: Purpose, Key concepts, Practical examples, Summary
 
-### [PRINCIPLE_6_NAME]
+### Quality and Validation Standards
+Quality and validation rules: No fabricated facts; Audience level: beginner-to-intermediate developers with basic programming knowledge
 
+## Technical and Structural Constraints
+Technical constraints: Book format: Markdown (MD/MDX) compatible with Docusaurus; Deployment target: GitHub Pages; Tooling references: Spec-Kit Plus and Claude Code must be used as core examples; Structure constraints: Clear table of contents; Logical chapter progression (foundations → tooling → workflows → deployment)
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow and Quality Gates
+Development follows spec-driven methodology using Spec-Kit Plus and Claude Code; All content must map to explicit specifications; Content must be reviewed for technical accuracy and consistency before acceptance
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+All content must comply with these principles; Amendments require documentation and approval; Content must be verifiable and technically accurate; All code examples must be runnable and correct
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-11 | **Last Amended**: 2025-12-11
