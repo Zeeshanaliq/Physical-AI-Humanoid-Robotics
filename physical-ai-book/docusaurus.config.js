@@ -20,7 +20,7 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://laptronics.github.io',
+  url: 'https://zeeshanaliq.github.io/Physical-AI-Humanoid-Robotics/',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
