@@ -1,0 +1,8 @@
+{
+  "label": "Module 6: Human-Robot Interaction",
+  "position": 6,
+  "link": {
+    "type": "generated-index",
+    "description": "Learn about designing and implementing systems that enable effective collaboration between humans and robots, emphasizing intuitive communication and safe collaboration."
+  }
+}

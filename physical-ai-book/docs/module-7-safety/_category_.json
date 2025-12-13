@@ -1,0 +1,8 @@
+{
+  "label": "Module 7: Safety & Ethics in Physical AI",
+  "position": 7,
+  "link": {
+    "type": "generated-index",
+    "description": "Understand how to design, implement, and verify safety and ethical considerations in physical AI systems to ensure they operate reliably, safely, and in accordance with human values."
+  }
+}

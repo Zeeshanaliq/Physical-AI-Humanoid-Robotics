@@ -43,7 +43,22 @@ const sidebars = {
     {
       type: 'category',
       label: 'Module 4: Vision-Language-Action (VLA) & Capstone',
-      items: ['module-4-vla/vla-overview', 'module-4-vla/goal-statement', 'module-4-vla/key-concepts'],
+      items: ['module-4-vla/vla-overview', 'module-4-vla/goal-statement', 'module-4-vla/key-concepts', 'module-4-vla/module-connections'],
+    },
+    {
+      type: 'category',
+      label: 'Module 5: Learning & Adaptation',
+      items: ['module-5-learning/learning-overview', 'module-5-learning/goal-statement', 'module-5-learning/key-concepts', 'module-5-learning/module-connections'],
+    },
+    {
+      type: 'category',
+      label: 'Module 6: Human-Robot Interaction',
+      items: ['module-6-interaction/interaction-overview', 'module-6-interaction/goal-statement', 'module-6-interaction/key-concepts', 'module-6-interaction/module-connections'],
+    },
+    {
+      type: 'category',
+      label: 'Module 7: Safety & Ethics in Physical AI',
+      items: ['module-7-safety/safety-overview', 'module-7-safety/goal-statement', 'module-7-safety/key-concepts', 'module-7-safety/module-connections'],
     },
   ],
 };

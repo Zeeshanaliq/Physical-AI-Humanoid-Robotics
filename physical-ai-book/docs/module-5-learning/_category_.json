@@ -1,0 +1,8 @@
+{
+  "label": "Module 5: Learning & Adaptation",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Explore how robots can learn from experience, adapt to changing environments, and continuously improve their capabilities through various learning paradigms."
+  }
+}

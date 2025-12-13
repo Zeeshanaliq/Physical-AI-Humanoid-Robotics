@@ -4,7 +4,10 @@
       "Bash(git fetch --all --prune)",
       "Bash(git rev-parse --git-dir)",
       "Bash(git --version)",
-      "Bash(git rev-parse --is-inside-work-tree)"
+      "Bash(git rev-parse --is-inside-work-tree)",
+      "Bash(mkdir -p \"C:\\Users\\Laptronics.co\\OneDrive\\Desktop\\sp-1\\humaniod-robotic-book\\physical-ai-book\\docs\\module-5-learning\")",
+      "Bash(mkdir -p \"C:\\Users\\Laptronics.co\\OneDrive\\Desktop\\sp-1\\humaniod-robotic-book\\physical-ai-book\\docs\\module-6-interaction\")",
+      "Bash(mkdir -p \"C:\\Users\\Laptronics.co\\OneDrive\\Desktop\\sp-1\\humaniod-robotic-book\\physical-ai-book\\docs\\module-7-safety\")"
     ]
   }
 }
