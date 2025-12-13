@@ -11,8 +11,8 @@ const config = {
   },
 
   // Set the production URL of your site here
-  url: 'physical-ai-humanoid-robotics-zeeshan.vercel.app',  // Ensure this is a valid full URL
-  baseUrl: '/',  // Ensure baseUrl is correct for GitHub Pages
+  url: 'https://physical-ai-humanoid-robotics-zeeshan.vercel.app',
+baseUrl: '/',
 
   // GitHub pages deployment config.
   organizationName: 'Laptronics', // Usually your GitHub org/user name
