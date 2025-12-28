@@ -1,0 +1,22 @@
+[run]
+source = backend/testing
+omit =
+    */tests/*
+    */test_*
+    */conftest.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    if settings.DEBUG:
+    raise NotImplemented
+    if 0:
+    if __name__ == .__main__.:
+
+show_missing = True
+precision = 2

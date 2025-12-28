@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Chatbot Integration Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+
+        .content {
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .section {
+            margin: 20px 0;
+            padding: 15px;
+            border-left: 4px solid #4a6cf7;
+            background-color: #f9f9f9;
+        }
+
+        .message {
+            margin: 10px 0;
+            padding: 8px;
+            border-radius: 4px;
+        }
+
+        .user-message {
+            background-color: #e3f2fd;
+            border-left: 3px solid #2196f3;
+        }
+
+        .bot-message {
+            background-color: #e8f5e9;
+            border-left: 3px solid #4caf50;
+        }
+
+        .system-message {
+            background-color: #fff3e0;
+            border-left: 3px solid #ff9800;
+            font-style: italic;
+        }
+
+        .error-message {
+            background-color: #ffebee;
+            border-left: 3px solid #f44336;
+            color: #c62828;
+        }
+
+        #rag-status {
+            font-size: 12px;
+        }
+
+        .status-connected {
+            color: #4caf50;
+        }
+
+        .status-disconnected {
+            color: #f44336;
+        }
+
+        .status-error {
+            color: #f44336;
+        }
+
+        .typing-dots span {
+            animation: typing 1.4s infinite;
+            animation-fill-mode: both;
+        }
+
+        .typing-dots span:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .typing-dots span:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .typing-dots span:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes typing {
+            0% { opacity: 0.4; }
+            50% { opacity: 1; }
+            100% { opacity: 0.4; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>RAG Chatbot Integration Test</h1>
+
+        <div class="content">
+            <p>Welcome to the RAG Chatbot integration test page. This page demonstrates the integration between the frontend UI and the backend RAG agent using WebSockets.</p>
+
+            <div class="section">
+                <h3>About this Integration</h3>
+                <p>This implementation features:</p>
+                <ul>
+                    <li>Real-time communication using WebSockets</li>
+                    <li>Server-side session management with browser storage fallback</li>
+                    <li>Conversation history persistence</li>
+                    <li>Automatic reconnection on network failures</li>
+                    <li>Responsive chat interface</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>How to Use</h3>
+                <p>Use the chat window in the bottom-right corner to ask questions about the book content. The RAG agent will retrieve relevant information and provide answers based on the book's content.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- The chat interface will be dynamically created by chat.js -->
+    <script src="chat.js"></script>
+</body>
+</html>
